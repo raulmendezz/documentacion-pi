@@ -39,3 +39,5 @@ La propuesta inicial cita la Instrucción 1/2026 de la Dirección General de Per
 La revisión de esta memoria se basa en los archivos de `apiProyecto`, `AppMovilFlutter`, `AppEscritorioWPF` y la configuración de MkDocs. No se aportan aquí los documentos normativos originales ni una validación de cumplimiento completo.
 
 La documentación se organiza con MkDocs Material y puede generar un sitio estático. En esta copia no se incluye evidencia de una publicación vigente en GitHub Pages.
+
+Esta documentación ha sido publicada mediante GitHub Pages.
